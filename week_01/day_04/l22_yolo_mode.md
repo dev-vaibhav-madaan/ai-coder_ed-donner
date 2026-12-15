@@ -33,7 +33,7 @@
 
 | Model class | Workflow |
 |---|---|
-| Fast frontier or small open-source | Baby steps: approve each change, eyes on every diff. **Don't YOLO**: you'll come back to "a pile of nonsense" |
+| Fast frontier or small open-source | Baby steps: approve each change, eyes on every diff. **Don't YOLOTerraform + GitHub Actions, Bedrock, Langfuse**: you'll come back to "a pile of nonsense" |
 | Top frontier (GPT-5.2-Codex, Gemini 3 Pro, Claude Opus 4.5, Ed's favourite) | YOLO works and gives great results |
 
 - Ed's main worry about YOLO with weak models isn't risk (though watch for that). It's wasted time and productivity.
